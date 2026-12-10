@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selat Makassar selatan – Air dingin dari mana?</title>
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script src="lib/leaflet.js"></script>
+<script src="lib/plotly.min.js"></script>
+</head>
+<body>
+<header>
+  <div class="kicker">OSPAN · KELOMPOK 4 · SELAT MAKASSAR SELATAN, SPERMONDE &amp; AMBANG DEWAKANG (117,5–120° BT; 3,5–6,5° LS) · 2013–2017</div>
+  <h1>Selat Makassar selatan: air dingin dari mana?</h1>
+  <div class="members">Muhammad Ichsan (12924002) · Tiara Salsabila Putri (12924042) · Shidqi Raka Annaufal (12924050) · Vania Belfalycia Damita (12924061)</div>
+  <nav id="tabs">
+    <button data-tab="ringkasan" class="active">1 · Ringkasan</button>
+    <button data-tab="peta">2 · Peta</button>
+    <button data-tab="stasiun">3 · Stasiun &amp; deret waktu</button>
+    <button data-tab="prediksi">4 · Prediksi vs hasil</button>
+    <button data-tab="klaim">5 · Uji klaim</button>
+    <button data-tab="kalkulator">6 · Bagaimana jika</button>
+    <button data-tab="skenario">7 · Skenario H8</button>
+    <button data-tab="metode">8 · Metode &amp; data</button>
+  </nav>
+</header>
+<main>
+  <div id="datawarn"></div>
+  <section id="ringkasan" class="tab active">
+    <div class="grid2">
+      <div id="sum-text" class="prose"></div>
+      <div><div id="sum-kpi" class="kpis"></div><div id="sum-chart" class="chart"></div></div>
+    </div>
+  </section>
+
+  <section id="peta" class="tab">
+    <div class="mapwrap">
+      <div id="map"></div>
+      <div class="panel">
+        <label>Lapisan <select id="layer"></select></label>
+        <div id="timebox"><span id="tlabel"></span><input type="range" id="tslider" min="0" max="11" value="7"><button id="play">▶</button></div>
+        <label><input type="checkbox" id="showwind" checked> Panah angin ERA5</label>
+        <label><input type="checkbox" id="showcur"> Panah arus permukaan GLORYS</label>
+        <label><input type="checkbox" id="showbox"> Kotak analisis</label>
+        <img id="legend" alt="legenda">
+        <p id="layerinfo" class="small"></p>
+        <p id="cursor" class="small mono"></p>
+      </div>
+    </div>
+    <h2>Arus permukaan pada penampang selat (jalur Arlindo) dan transpornya (B3)</h2>
+    <div class="grid2"><div id="sec-hov" class="chart"></div><div id="sec-tr" class="chart"></div></div>
+    <div id="sec-note" class="prose small"></div>
+  </section>
+
+  <section id="stasiun" class="tab">
+    <div class="grid2">
+      <div><div id="map2"></div><p class="small">Klik titik/kotak analisis untuk melihat deret waktunya. Titik kuning = profil Argo (D9). Bintang = ambang Dewakang.</p></div>
+      <div id="stview"><div id="ptchart" class="chart"></div></div>
+    </div>
+    <h2>Deret waktu bulanan 2013–2017</h2>
+    <div id="coastts" class="chart tall"></div>
+    <h2>Siklus musiman gabungan</h2>
+    <div id="seasonal" class="chart tall"></div>
+    <h2>Lag-korelasi anomali terhadap ONI (ENSO) dan DMI (IOD)</h2>
+    <div id="lagcorr" class="chart"></div>
+    <h2>Profil Argo: lapisan termoklin yang diangkat</h2>
+    <div class="grid2"><div id="argo-T" class="chart mid"></div><div id="argo-N2" class="chart mid"></div></div>
+    <div id="argo-note" class="prose small"></div>
+    <h2>Arus pasut model di ambang Dewakang (D2)</h2>
+    <div id="st-note" class="prose small"></div>
+    <div class="grid2"><div id="st-hourly" class="chart"></div><div id="st-spec" class="chart"></div></div>
+    <div class="grid2"><div id="st-daily" class="chart"></div><div id="st-cons"></div></div>
+  </section>
+
+  <section id="prediksi" class="tab">
+    <p class="prose">Prediksi B1 dikunci di <code>data/prediksi_b1.json</code>. Nilai data dibaca dari <code>data/dashboard.json</code> yang dibuat oleh <code>scripts/s1_olah.py</code> dan <code>scripts/s2_dashboard_data.py</code>.</p>
+    <div id="predtable"></div>
+    <h2>Di mana teori sederhana gagal (B4d)</h2>
+    <div id="gagal" class="prose"></div>
+    <h2>Budget panas lapisan campuran: musim barat vs musim timur (B4)</h2>
+    <label class="small">Kotak: <select id="bbox"></select></label>
+    <div class="grid2"><div id="budget" class="chart mid"></div><div id="budget-season" class="chart mid"></div></div>
+    <div id="budget-note" class="prose small"></div>
+  </section>
+
+  <section id="klaim" class="tab">
+    <blockquote>“Air dingin di selatan Selat Makassar saat musim timur dibawa Arlindo dari Pasifik.”</blockquote>
+    <div id="verdict"></div>
+    <div id="evidence" class="cards"></div>
+    <div class="grid2"><div id="klaim-chart" class="chart"></div><div id="klaim-chart2" class="chart"></div></div>
+  </section>
+
+  <section id="kalkulator" class="tab">
+    <div class="grid2">
+      <div id="calc-in" class="calc"></div>
+      <div><div id="calc-out" class="kpis"></div><div id="calc-chart" class="chart"></div></div>
+    </div>
+    <p class="small" id="calc-src"></p>
+  </section>
+
+  <section id="skenario" class="tab"><div id="sken" class="prose"></div><div id="sken-chart" class="chart"></div></section>
+
+  <section id="metode" class="tab"><div id="met" class="prose"></div></section>
+</main>
+<footer>Data: CMEMS (GLORYS12, OSTIA, FES2014), ECMWF ERA5, NASA OceanColor, Argo (AOML), GEBCO, NOAA CPC/PSL. Dibuat otomatis dari <span id="gen"></span>.</footer>
+<script src="app.js"></script>
+</body>
+</html>
