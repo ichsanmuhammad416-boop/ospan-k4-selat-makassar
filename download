@@ -1,0 +1,4 @@
+RAW/
+OUT/
+__pycache__/
+*.nc

@@ -1,0 +1,2193 @@
+{
+ "status_data": {
+  "D8": "gebco_2026_n-3.5_s-6.5_w117.5_e120.0.nc",
+  "D7": {
+   "tahun": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "bulan_tersedia": 60,
+   "bulan_kosong": [],
+   "bulan_Qnet_kosong": [
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-11",
+    "2017-12"
+   ]
+  },
+  "D6": {
+   "berkas": "cmems_mod_glo_phy_my_0.083deg_P1M-m_1796624287996.nc",
+   "kedalaman_m": [
+    0.494
+   ],
+   "periode": [
+    "2013-01",
+    "2017-12"
+   ],
+   "variabel": [
+    "thetao",
+    "so",
+    "uo",
+    "vo",
+    "zos",
+    "mlotst"
+   ]
+  },
+  "D4": {
+   "berkas": "METOFFICE-GLO-SST-L4-REP-OBS-SST_1796616867006.nc",
+   "sumber": "OSTIA L4 harian",
+   "periode": [
+    "2013-01-01",
+    "2017-12-31"
+   ],
+   "resolusi": 0.05
+  },
+  "D5": {
+   "berkas": 60,
+   "sumber": "NASA OceanColor MODIS-Aqua L3m bulanan 4 km (chlor_a)",
+   "periode": [
+    "2013-01",
+    "2017-12"
+   ]
+  },
+  "D10": {
+   "ONI": "NOAA CPC ONI (ERSSTv5), musim 3-bulan ditaruh di bulan tengah",
+   "DMI": "NOAA PSL DMI HadISST1.1",
+   "MJO": "MJO_RMM.txt (BoM) diunduh, tidak dipakai di hitungan bulanan"
+  },
+  "D9": {
+   "profil": 170,
+   "float": [
+    "5903451",
+    "5904965"
+   ],
+   "periode": [
+    "2013-10-09",
+    "2018-12-08"
+   ]
+  },
+  "D2": {
+   "arus": "ada",
+   "elevasi": "Elevasi Pasut.nc hanya 1 langkah waktu (2022-09-01), tidak dipakai"
+  }
+ },
+ "konstanta": {
+  "rho0": 1025.0,
+  "rho_udara": 1.22,
+  "Cd": 0.0013,
+  "cp": 3990.0,
+  "f_5S": -1.2710967833803962e-05,
+  "f_4p6S": -1.1696371521969442e-05,
+  "f_5p8S": -1.473825249375526e-05,
+  "beta_5S": 2.280443056962743e-11
+ },
+ "kotak": {
+  "pantai_selatan": {
+   "nama": "Pantai selatan Sulawesi Selatan (Takalar–Jeneponto)",
+   "lon": [
+    119.4,
+    120.0
+   ],
+   "lat": [
+    -6.1,
+    -5.62
+   ]
+  },
+  "spermonde": {
+   "nama": "Paparan Spermonde (pantai barat Makassar)",
+   "lon": [
+    118.85,
+    119.35
+   ],
+   "lat": [
+    -5.4,
+    -4.0
+   ]
+  },
+  "selat_utara": {
+   "nama": "Selat Makassar tengah (jalur masuk Arlindo)",
+   "lon": [
+    117.8,
+    118.9
+   ],
+   "lat": [
+    -4.3,
+    -3.5
+   ]
+  },
+  "dewakang": {
+   "nama": "Ambang Dewakang",
+   "lon": [
+    118.55,
+    119.25
+   ],
+   "lat": [
+    -5.95,
+    -5.45
+   ]
+  },
+  "flores": {
+   "nama": "Laut Flores utara",
+   "lon": [
+    118.0,
+    119.6
+   ],
+   "lat": [
+    -6.5,
+    -6.15
+   ]
+  },
+  "selat_selatan": {
+   "nama": "Selat Makassar selatan (seluruh kotak selatan 5° LS)",
+   "lon": [
+    117.5,
+    120.0
+   ],
+   "lat": [
+    -6.5,
+    -5.0
+   ]
+  }
+ },
+ "pantai": {
+  "barat": {
+   "azimut_sejajar": 13.0,
+   "azimut_ke_laut": 283.0,
+   "lon_rata": 119.506
+  },
+  "selatan": {
+   "azimut_sejajar": 94.4,
+   "azimut_ke_laut": 184.4,
+   "lat_rata": -5.651
+  }
+ },
+ "ambang_dewakang": {
+  "lat": -5.252,
+  "lon": 118.81,
+  "kedalaman_m": 625.0,
+  "metode": "maks-min kedalaman GEBCO pada 118,5–119,4° BT, 5,2–6,1° LS"
+ },
+ "paparan_spermonde_km2": 6697.0,
+ "ekman_klim": {
+  "barat_M_off": {
+   "Jan": -0.698,
+   "Feb": -0.536,
+   "Mar": -0.222,
+   "Apr": -0.09,
+   "Mei": 0.184,
+   "Jun": 0.185,
+   "Jul": 0.466,
+   "Agu": 0.776,
+   "Sep": 1.048,
+   "Okt": 0.846,
+   "Nov": 0.01,
+   "Des": -0.505
+  },
+  "selatan_M_off": {
+   "Jan": -4.678,
+   "Feb": -3.426,
+   "Mar": -1.872,
+   "Apr": 0.535,
+   "Mei": 3.361,
+   "Jun": 3.812,
+   "Jul": 5.271,
+   "Agu": 5.784,
+   "Sep": 4.678,
+   "Okt": 3.189,
+   "Nov": 0.43,
+   "Des": -3.154
+  },
+  "barat_u10": {
+   "Jan": 3.55,
+   "Feb": 2.58,
+   "Mar": 1.6,
+   "Apr": 0.24,
+   "Mei": -1.15,
+   "Jun": -1.62,
+   "Jul": -2.11,
+   "Agu": -1.89,
+   "Sep": -1.08,
+   "Okt": -0.49,
+   "Nov": 0.72,
+   "Des": 2.76
+  },
+  "barat_v10": {
+   "Jan": -1.7,
+   "Feb": -1.4,
+   "Mar": -0.81,
+   "Apr": -0.24,
+   "Mei": 0.68,
+   "Jun": 0.81,
+   "Jul": 1.45,
+   "Agu": 1.83,
+   "Sep": 1.88,
+   "Okt": 1.37,
+   "Nov": -0.26,
+   "Des": -1.44
+  },
+  "selatan_u10": {
+   "Jan": 5.3,
+   "Feb": 4.51,
+   "Mar": 2.85,
+   "Apr": -1.12,
+   "Mei": -5.09,
+   "Jun": -5.58,
+   "Jul": -6.75,
+   "Agu": -7.06,
+   "Sep": -6.01,
+   "Okt": -4.47,
+   "Nov": -0.87,
+   "Des": 4.27
+  },
+  "selatan_v10": {
+   "Jan": -3.07,
+   "Feb": -2.61,
+   "Mar": -1.63,
+   "Apr": -0.34,
+   "Mei": 0.35,
+   "Jun": 0.29,
+   "Jul": 0.64,
+   "Agu": 0.95,
+   "Sep": 1.43,
+   "Okt": 1.37,
+   "Nov": 0.22,
+   "Des": -2.47
+  },
+  "tau_sejajar_selatan": {
+   "Jan": -0.0707,
+   "Feb": -0.0518,
+   "Mar": -0.0283,
+   "Apr": 0.0081,
+   "Mei": 0.0508,
+   "Jun": 0.0576,
+   "Jul": 0.0796,
+   "Agu": 0.0874,
+   "Sep": 0.0707,
+   "Okt": 0.0482,
+   "Nov": 0.0065,
+   "Des": -0.0476
+  },
+  "tau_sejajar_barat": {
+   "Jan": -0.0084,
+   "Feb": -0.0064,
+   "Mar": -0.0027,
+   "Apr": -0.0011,
+   "Mei": 0.0022,
+   "Jun": 0.0022,
+   "Jul": 0.0056,
+   "Agu": 0.0093,
+   "Sep": 0.0126,
+   "Okt": 0.0101,
+   "Nov": 0.0001,
+   "Des": -0.0061
+  },
+  "wE_selat_utara_mday": {
+   "Jan": -1.099,
+   "Feb": -1.011,
+   "Mar": -0.609,
+   "Apr": -0.183,
+   "Mei": -0.406,
+   "Jun": -0.702,
+   "Jul": -1.146,
+   "Agu": -1.038,
+   "Sep": 0.259,
+   "Okt": 0.417,
+   "Nov": -0.077,
+   "Des": -0.609
+  },
+  "wE_pantai_selatan_mday": {
+   "Jan": -5.934,
+   "Feb": -5.028,
+   "Mar": -2.772,
+   "Apr": 0.773,
+   "Mei": 4.298,
+   "Jun": 4.958,
+   "Jul": 6.314,
+   "Agu": 6.647,
+   "Sep": 5.271,
+   "Okt": 3.66,
+   "Nov": 0.084,
+   "Des": -4.379
+  },
+  "wE_flores_mday": {
+   "Jan": 0.419,
+   "Feb": 0.165,
+   "Mar": 0.215,
+   "Apr": -0.034,
+   "Mei": -1.014,
+   "Jun": -0.974,
+   "Jul": -1.559,
+   "Agu": -1.692,
+   "Sep": -1.568,
+   "Okt": -1.036,
+   "Nov": -0.142,
+   "Des": 0.657
+  },
+  "wE_spermonde_mday": {
+   "Jan": -1.513,
+   "Feb": -1.689,
+   "Mar": -0.939,
+   "Apr": -0.198,
+   "Mei": 0.241,
+   "Jun": 0.203,
+   "Jul": 0.494,
+   "Agu": 1.31,
+   "Sep": 1.998,
+   "Okt": 1.414,
+   "Nov": 0.056,
+   "Des": -0.843
+  }
+ },
+ "ekman_musim": {
+  "DJF (musim barat)": {
+   "M_off_barat": -0.58,
+   "M_off_selatan": -3.753,
+   "U_selatan": 5.43,
+   "arah_datang_selatan": 300.0,
+   "tau_sejajar_selatan": -0.0567,
+   "wE_selat_mday": -0.907,
+   "wE_pantai_selatan_mday": -5.114,
+   "wE_flores_mday": 0.414
+  },
+  "JJA (musim timur)": {
+   "M_off_barat": 0.476,
+   "M_off_selatan": 4.956,
+   "U_selatan": 6.51,
+   "arah_datang_selatan": 96.0,
+   "tau_sejajar_selatan": 0.0749,
+   "wE_selat_mday": -0.962,
+   "wE_pantai_selatan_mday": 5.973,
+   "wE_flores_mday": -1.408
+  },
+  "SON (peralihan II)": {
+   "M_off_barat": 0.635,
+   "M_off_selatan": 2.765,
+   "U_selatan": 4.24,
+   "arah_datang_selatan": 105.0,
+   "tau_sejajar_selatan": 0.0418,
+   "wE_selat_mday": 0.199,
+   "wE_pantai_selatan_mday": 3.005,
+   "wE_flores_mday": -0.915
+  }
+ },
+ "klim": {
+  "pantai_selatan": {
+   "sst": {
+    "Jan": 29.139,
+    "Feb": 29.061,
+    "Mar": 29.403,
+    "Apr": 29.618,
+    "Mei": 28.8,
+    "Jun": 28.087,
+    "Jul": 27.104,
+    "Agu": 26.476,
+    "Sep": 26.664,
+    "Okt": 27.825,
+    "Nov": 29.49,
+    "Des": 29.781
+   },
+   "chl": {
+    "Jan": 0.477,
+    "Feb": 0.325,
+    "Mar": 0.402,
+    "Apr": 0.432,
+    "Mei": 0.706,
+    "Jun": 0.86,
+    "Jul": 1.266,
+    "Agu": 1.442,
+    "Sep": 1.408,
+    "Okt": 0.66,
+    "Nov": 0.318,
+    "Des": 0.427
+   },
+   "mld": {
+    "Jan": 20.18,
+    "Feb": 16.09,
+    "Mar": 12.71,
+    "Apr": 10.55,
+    "Mei": 10.61,
+    "Jun": 11.02,
+    "Jul": 11.24,
+    "Agu": 11.52,
+    "Sep": 12.08,
+    "Okt": 12.1,
+    "Nov": 11.75,
+    "Des": 17.9
+   },
+   "sss": {
+    "Jan": 32.941,
+    "Feb": 32.211,
+    "Mar": 31.46,
+    "Apr": 31.828,
+    "Mei": 33.062,
+    "Jun": 33.388,
+    "Jul": 33.688,
+    "Agu": 34.042,
+    "Sep": 34.192,
+    "Okt": 34.236,
+    "Nov": 33.909,
+    "Des": 33.433
+   },
+   "v": {
+    "Jan": -0.0638,
+    "Feb": -0.0454,
+    "Mar": -0.0406,
+    "Apr": -0.0644,
+    "Mei": -0.1393,
+    "Jun": -0.1263,
+    "Jul": -0.13,
+    "Agu": -0.1298,
+    "Sep": -0.0672,
+    "Okt": -0.0226,
+    "Nov": -0.0071,
+    "Des": -0.0379
+   },
+   "u": {
+    "Jan": 0.2722,
+    "Feb": 0.2398,
+    "Mar": 0.1191,
+    "Apr": -0.1174,
+    "Mei": -0.2949,
+    "Jun": -0.2976,
+    "Jul": -0.3475,
+    "Agu": -0.3317,
+    "Sep": -0.1977,
+    "Okt": -0.1322,
+    "Nov": 0.0337,
+    "Des": 0.2144
+   },
+   "zos": {
+    "Jan": 0.7022,
+    "Feb": 0.7037,
+    "Mar": 0.6908,
+    "Apr": 0.6501,
+    "Mei": 0.6099,
+    "Jun": 0.5984,
+    "Jul": 0.5561,
+    "Agu": 0.5166,
+    "Sep": 0.5441,
+    "Okt": 0.5737,
+    "Nov": 0.6361,
+    "Des": 0.676
+   },
+   "wE": {
+    "Jan": -5.934,
+    "Feb": -5.028,
+    "Mar": -2.772,
+    "Apr": 0.773,
+    "Mei": 4.298,
+    "Jun": 4.958,
+    "Jul": 6.314,
+    "Agu": 6.647,
+    "Sep": 5.271,
+    "Okt": 3.66,
+    "Nov": 0.084,
+    "Des": -4.379
+   },
+   "Qnet": {
+    "Jan": -2.6,
+    "Feb": 20.6,
+    "Mar": 54.5,
+    "Apr": 56.2,
+    "Mei": 31.0,
+    "Jun": 19.2,
+    "Jul": 15.3,
+    "Agu": 50.8,
+    "Sep": 96.4,
+    "Okt": 105.4,
+    "Nov": 92.7,
+    "Des": -1.0
+   }
+  },
+  "spermonde": {
+   "sst": {
+    "Jan": 29.454,
+    "Feb": 29.324,
+    "Mar": 29.782,
+    "Apr": 30.127,
+    "Mei": 29.944,
+    "Jun": 29.459,
+    "Jul": 28.913,
+    "Agu": 28.255,
+    "Sep": 28.521,
+    "Okt": 29.255,
+    "Nov": 30.093,
+    "Des": 29.961
+   },
+   "chl": {
+    "Jan": 0.361,
+    "Feb": 0.382,
+    "Mar": 0.378,
+    "Apr": 0.31,
+    "Mei": 0.277,
+    "Jun": 0.278,
+    "Jul": 0.32,
+    "Agu": 0.396,
+    "Sep": 0.438,
+    "Okt": 0.305,
+    "Nov": 0.28,
+    "Des": 0.383
+   },
+   "mld": {
+    "Jan": 20.28,
+    "Feb": 14.64,
+    "Mar": 12.02,
+    "Apr": 10.75,
+    "Mei": 11.19,
+    "Jun": 12.87,
+    "Jul": 13.83,
+    "Agu": 14.27,
+    "Sep": 14.17,
+    "Okt": 13.11,
+    "Nov": 12.01,
+    "Des": 18.38
+   },
+   "sss": {
+    "Jan": 32.817,
+    "Feb": 32.001,
+    "Mar": 31.225,
+    "Apr": 31.847,
+    "Mei": 33.313,
+    "Jun": 33.769,
+    "Jul": 34.114,
+    "Agu": 34.391,
+    "Sep": 34.332,
+    "Okt": 34.219,
+    "Nov": 33.657,
+    "Des": 33.294
+   },
+   "v": {
+    "Jan": -0.0308,
+    "Feb": -0.0375,
+    "Mar": 0.0095,
+    "Apr": 0.0327,
+    "Mei": 0.0533,
+    "Jun": 0.0653,
+    "Jul": 0.1037,
+    "Agu": 0.101,
+    "Sep": 0.1281,
+    "Okt": 0.089,
+    "Nov": 0.0556,
+    "Des": 0.0143
+   },
+   "u": {
+    "Jan": 0.0857,
+    "Feb": 0.1033,
+    "Mar": 0.0352,
+    "Apr": -0.063,
+    "Mei": -0.1037,
+    "Jun": -0.0828,
+    "Jul": -0.1162,
+    "Agu": -0.0924,
+    "Sep": -0.0683,
+    "Okt": -0.0262,
+    "Nov": 0.0441,
+    "Des": 0.0855
+   },
+   "zos": {
+    "Jan": 0.707,
+    "Feb": 0.7045,
+    "Mar": 0.6891,
+    "Apr": 0.6468,
+    "Mei": 0.6116,
+    "Jun": 0.6007,
+    "Jul": 0.5591,
+    "Agu": 0.5252,
+    "Sep": 0.5539,
+    "Okt": 0.5849,
+    "Nov": 0.6447,
+    "Des": 0.682
+   },
+   "wE": {
+    "Jan": -1.513,
+    "Feb": -1.689,
+    "Mar": -0.939,
+    "Apr": -0.198,
+    "Mei": 0.241,
+    "Jun": 0.203,
+    "Jul": 0.494,
+    "Agu": 1.31,
+    "Sep": 1.998,
+    "Okt": 1.414,
+    "Nov": 0.056,
+    "Des": -0.843
+   },
+   "Qnet": {
+    "Jan": 11.1,
+    "Feb": 54.7,
+    "Mar": 62.2,
+    "Apr": 62.0,
+    "Mei": 61.0,
+    "Jun": 44.5,
+    "Jul": 43.2,
+    "Agu": 74.4,
+    "Sep": 94.1,
+    "Okt": 98.0,
+    "Nov": 94.2,
+    "Des": 8.9
+   }
+  },
+  "selat_utara": {
+   "sst": {
+    "Jan": 29.398,
+    "Feb": 29.252,
+    "Mar": 29.797,
+    "Apr": 30.292,
+    "Mei": 30.093,
+    "Jun": 29.58,
+    "Jul": 28.992,
+    "Agu": 28.578,
+    "Sep": 28.694,
+    "Okt": 29.339,
+    "Nov": 29.996,
+    "Des": 29.814
+   },
+   "chl": {
+    "Jan": 0.244,
+    "Feb": 0.38,
+    "Mar": 0.343,
+    "Apr": 0.274,
+    "Mei": 0.214,
+    "Jun": 0.212,
+    "Jul": 0.243,
+    "Agu": 0.247,
+    "Sep": 0.24,
+    "Okt": 0.216,
+    "Nov": 0.191,
+    "Des": 0.232
+   },
+   "mld": {
+    "Jan": 19.27,
+    "Feb": 12.26,
+    "Mar": 11.13,
+    "Apr": 10.66,
+    "Mei": 12.09,
+    "Jun": 15.07,
+    "Jul": 16.72,
+    "Agu": 17.83,
+    "Sep": 16.9,
+    "Okt": 15.0,
+    "Nov": 12.83,
+    "Des": 17.25
+   },
+   "sss": {
+    "Jan": 32.67,
+    "Feb": 31.461,
+    "Mar": 31.029,
+    "Apr": 31.565,
+    "Mei": 32.574,
+    "Jun": 33.285,
+    "Jul": 33.824,
+    "Agu": 34.085,
+    "Sep": 34.068,
+    "Okt": 33.972,
+    "Nov": 33.541,
+    "Des": 33.176
+   },
+   "v": {
+    "Jan": 0.0449,
+    "Feb": -0.0452,
+    "Mar": -0.0977,
+    "Apr": -0.1108,
+    "Mei": -0.1592,
+    "Jun": -0.1959,
+    "Jul": -0.2788,
+    "Agu": -0.3642,
+    "Sep": -0.392,
+    "Okt": -0.3015,
+    "Nov": -0.2575,
+    "Des": -0.0043
+   },
+   "u": {
+    "Jan": 0.1655,
+    "Feb": 0.133,
+    "Mar": -0.0075,
+    "Apr": -0.0556,
+    "Mei": -0.0871,
+    "Jun": -0.0804,
+    "Jul": -0.1429,
+    "Agu": -0.1366,
+    "Sep": -0.1124,
+    "Okt": -0.0733,
+    "Nov": 0.0088,
+    "Des": 0.1675
+   },
+   "zos": {
+    "Jan": 0.7008,
+    "Feb": 0.6987,
+    "Mar": 0.6729,
+    "Apr": 0.632,
+    "Mei": 0.6076,
+    "Jun": 0.5953,
+    "Jul": 0.5456,
+    "Agu": 0.5083,
+    "Sep": 0.5296,
+    "Okt": 0.5643,
+    "Nov": 0.6257,
+    "Des": 0.6738
+   },
+   "wE": {
+    "Jan": -1.099,
+    "Feb": -1.011,
+    "Mar": -0.609,
+    "Apr": -0.183,
+    "Mei": -0.406,
+    "Jun": -0.702,
+    "Jul": -1.146,
+    "Agu": -1.038,
+    "Sep": 0.259,
+    "Okt": 0.417,
+    "Nov": -0.077,
+    "Des": -0.609
+   },
+   "Qnet": {
+    "Jan": 15.8,
+    "Feb": 46.0,
+    "Mar": 60.8,
+    "Apr": 52.3,
+    "Mei": 47.7,
+    "Jun": 23.5,
+    "Jul": 8.7,
+    "Agu": 27.4,
+    "Sep": 63.8,
+    "Okt": 89.8,
+    "Nov": 88.9,
+    "Des": 14.1
+   }
+  },
+  "dewakang": {
+   "sst": {
+    "Jan": 29.051,
+    "Feb": 29.026,
+    "Mar": 29.462,
+    "Apr": 29.882,
+    "Mei": 29.228,
+    "Jun": 28.65,
+    "Jul": 27.867,
+    "Agu": 26.95,
+    "Sep": 27.533,
+    "Okt": 28.464,
+    "Nov": 29.74,
+    "Des": 29.72
+   },
+   "chl": {
+    "Jan": 0.261,
+    "Feb": 0.236,
+    "Mar": 0.272,
+    "Apr": 0.235,
+    "Mei": 0.3,
+    "Jun": 0.333,
+    "Jul": 0.583,
+    "Agu": 0.796,
+    "Sep": 0.751,
+    "Okt": 0.337,
+    "Nov": 0.213,
+    "Des": 0.199
+   },
+   "mld": {
+    "Jan": 22.43,
+    "Feb": 16.71,
+    "Mar": 12.44,
+    "Apr": 11.0,
+    "Mei": 14.03,
+    "Jun": 16.64,
+    "Jul": 18.67,
+    "Agu": 18.29,
+    "Sep": 16.23,
+    "Okt": 14.64,
+    "Nov": 12.63,
+    "Des": 19.0
+   },
+   "sss": {
+    "Jan": 32.914,
+    "Feb": 32.146,
+    "Mar": 31.41,
+    "Apr": 31.877,
+    "Mei": 33.405,
+    "Jun": 33.77,
+    "Jul": 34.086,
+    "Agu": 34.332,
+    "Sep": 34.258,
+    "Okt": 34.185,
+    "Nov": 33.692,
+    "Des": 33.385
+   },
+   "v": {
+    "Jan": 0.0498,
+    "Feb": 0.0329,
+    "Mar": 0.0162,
+    "Apr": -0.0122,
+    "Mei": -0.0738,
+    "Jun": -0.0748,
+    "Jul": -0.1007,
+    "Agu": -0.1221,
+    "Sep": -0.1881,
+    "Okt": -0.1535,
+    "Nov": -0.1793,
+    "Des": -0.048
+   },
+   "u": {
+    "Jan": 0.2316,
+    "Feb": 0.1702,
+    "Mar": 0.1032,
+    "Apr": -0.0749,
+    "Mei": -0.0721,
+    "Jun": -0.0743,
+    "Jul": -0.0858,
+    "Agu": -0.0478,
+    "Sep": 0.0094,
+    "Okt": 0.0103,
+    "Nov": 0.1066,
+    "Des": 0.2058
+   },
+   "zos": {
+    "Jan": 0.6991,
+    "Feb": 0.7018,
+    "Mar": 0.6883,
+    "Apr": 0.6503,
+    "Mei": 0.6115,
+    "Jun": 0.6001,
+    "Jul": 0.5587,
+    "Agu": 0.5206,
+    "Sep": 0.5475,
+    "Okt": 0.5761,
+    "Nov": 0.6327,
+    "Des": 0.6712
+   },
+   "wE": {
+    "Jan": -0.7,
+    "Feb": -0.77,
+    "Mar": -0.154,
+    "Apr": 1.25,
+    "Mei": 4.237,
+    "Jun": 4.651,
+    "Jul": 6.454,
+    "Agu": 6.676,
+    "Sep": 5.356,
+    "Okt": 3.599,
+    "Nov": 0.975,
+    "Des": -0.065
+   },
+   "Qnet": {
+    "Jan": 0.1,
+    "Feb": 32.3,
+    "Mar": 59.9,
+    "Apr": 63.9,
+    "Mei": 39.0,
+    "Jun": 24.1,
+    "Jul": 3.0,
+    "Agu": 45.2,
+    "Sep": 63.2,
+    "Okt": 77.0,
+    "Nov": 89.8,
+    "Des": 6.1
+   }
+  },
+  "flores": {
+   "sst": {
+    "Jan": 28.929,
+    "Feb": 28.87,
+    "Mar": 29.473,
+    "Apr": 29.862,
+    "Mei": 29.142,
+    "Jun": 28.598,
+    "Jul": 27.789,
+    "Agu": 26.964,
+    "Sep": 27.322,
+    "Okt": 28.411,
+    "Nov": 29.685,
+    "Des": 29.716
+   },
+   "chl": {
+    "Jan": 0.266,
+    "Feb": 0.183,
+    "Mar": 0.198,
+    "Apr": 0.176,
+    "Mei": 0.224,
+    "Jun": 0.237,
+    "Jul": 0.358,
+    "Agu": 0.474,
+    "Sep": 0.507,
+    "Okt": 0.282,
+    "Nov": 0.168,
+    "Des": 0.159
+   },
+   "mld": {
+    "Jan": 19.4,
+    "Feb": 15.79,
+    "Mar": 12.83,
+    "Apr": 11.71,
+    "Mei": 15.27,
+    "Jun": 18.06,
+    "Jul": 20.82,
+    "Agu": 20.88,
+    "Sep": 18.5,
+    "Okt": 16.42,
+    "Nov": 13.71,
+    "Des": 18.12
+   },
+   "sss": {
+    "Jan": 33.137,
+    "Feb": 32.35,
+    "Mar": 31.625,
+    "Apr": 31.571,
+    "Mei": 33.035,
+    "Jun": 33.497,
+    "Jul": 33.797,
+    "Agu": 34.148,
+    "Sep": 34.257,
+    "Okt": 34.198,
+    "Nov": 33.85,
+    "Des": 33.669
+   },
+   "v": {
+    "Jan": 0.0074,
+    "Feb": 0.0569,
+    "Mar": 0.002,
+    "Apr": -0.0424,
+    "Mei": -0.0977,
+    "Jun": -0.1006,
+    "Jul": -0.1029,
+    "Agu": -0.1128,
+    "Sep": -0.1416,
+    "Okt": -0.1123,
+    "Nov": -0.0938,
+    "Des": -0.0401
+   },
+   "u": {
+    "Jan": 0.5469,
+    "Feb": 0.4265,
+    "Mar": 0.2965,
+    "Apr": 0.0071,
+    "Mei": -0.2165,
+    "Jun": -0.24,
+    "Jul": -0.2836,
+    "Agu": -0.2744,
+    "Sep": -0.0879,
+    "Okt": -0.0332,
+    "Nov": 0.1319,
+    "Des": 0.3839
+   },
+   "zos": {
+    "Jan": 0.6635,
+    "Feb": 0.6752,
+    "Mar": 0.6701,
+    "Apr": 0.6511,
+    "Mei": 0.6157,
+    "Jun": 0.6055,
+    "Jul": 0.5653,
+    "Agu": 0.5228,
+    "Sep": 0.5378,
+    "Okt": 0.5661,
+    "Nov": 0.6169,
+    "Des": 0.6436
+   },
+   "wE": {
+    "Jan": 0.419,
+    "Feb": 0.165,
+    "Mar": 0.215,
+    "Apr": -0.034,
+    "Mei": -1.014,
+    "Jun": -0.974,
+    "Jul": -1.559,
+    "Agu": -1.692,
+    "Sep": -1.568,
+    "Okt": -1.036,
+    "Nov": -0.142,
+    "Des": 0.657
+   },
+   "Qnet": {
+    "Jan": 10.2,
+    "Feb": 30.7,
+    "Mar": 65.6,
+    "Apr": 59.4,
+    "Mei": 24.8,
+    "Jun": 10.5,
+    "Jul": -2.4,
+    "Agu": 41.3,
+    "Sep": 84.5,
+    "Okt": 101.5,
+    "Nov": 105.0,
+    "Des": 18.2
+   }
+  },
+  "selat_selatan": {
+   "sst": {
+    "Jan": 29.02,
+    "Feb": 28.987,
+    "Mar": 29.498,
+    "Apr": 29.931,
+    "Mei": 29.407,
+    "Jun": 28.825,
+    "Jul": 28.048,
+    "Agu": 27.344,
+    "Sep": 27.724,
+    "Okt": 28.599,
+    "Nov": 29.741,
+    "Des": 29.688
+   },
+   "chl": {
+    "Jan": 0.344,
+    "Feb": 0.305,
+    "Mar": 0.323,
+    "Apr": 0.282,
+    "Mei": 0.332,
+    "Jun": 0.376,
+    "Jul": 0.537,
+    "Agu": 0.63,
+    "Sep": 0.621,
+    "Okt": 0.354,
+    "Nov": 0.248,
+    "Des": 0.277
+   },
+   "mld": {
+    "Jan": 20.55,
+    "Feb": 15.39,
+    "Mar": 12.5,
+    "Apr": 11.1,
+    "Mei": 13.59,
+    "Jun": 16.33,
+    "Jul": 18.57,
+    "Agu": 18.66,
+    "Sep": 16.63,
+    "Okt": 15.04,
+    "Nov": 12.88,
+    "Des": 17.9
+   },
+   "sss": {
+    "Jan": 32.898,
+    "Feb": 32.096,
+    "Mar": 31.378,
+    "Apr": 31.655,
+    "Mei": 33.004,
+    "Jun": 33.517,
+    "Jul": 33.895,
+    "Agu": 34.207,
+    "Sep": 34.219,
+    "Okt": 34.167,
+    "Nov": 33.803,
+    "Des": 33.464
+   },
+   "v": {
+    "Jan": 0.0107,
+    "Feb": 0.0053,
+    "Mar": -0.0212,
+    "Apr": -0.0471,
+    "Mei": -0.0941,
+    "Jun": -0.0977,
+    "Jul": -0.1144,
+    "Agu": -0.1326,
+    "Sep": -0.1643,
+    "Okt": -0.1255,
+    "Nov": -0.1217,
+    "Des": -0.0352
+   },
+   "u": {
+    "Jan": 0.3007,
+    "Feb": 0.2191,
+    "Mar": 0.1328,
+    "Apr": -0.0573,
+    "Mei": -0.1589,
+    "Jun": -0.1622,
+    "Jul": -0.2032,
+    "Agu": -0.1972,
+    "Sep": -0.1221,
+    "Okt": -0.0802,
+    "Nov": 0.0451,
+    "Des": 0.2304
+   },
+   "zos": {
+    "Jan": 0.6898,
+    "Feb": 0.694,
+    "Mar": 0.6823,
+    "Apr": 0.6491,
+    "Mei": 0.6124,
+    "Jun": 0.6001,
+    "Jul": 0.5568,
+    "Agu": 0.517,
+    "Sep": 0.5368,
+    "Okt": 0.5674,
+    "Nov": 0.6228,
+    "Des": 0.6618
+   },
+   "wE": {
+    "Jan": -0.759,
+    "Feb": -0.783,
+    "Mar": -0.303,
+    "Apr": 0.408,
+    "Mei": 1.228,
+    "Jun": 1.405,
+    "Jul": 1.817,
+    "Agu": 1.906,
+    "Sep": 1.515,
+    "Okt": 1.121,
+    "Nov": 0.288,
+    "Des": -0.227
+   },
+   "Qnet": {
+    "Jan": 2.4,
+    "Feb": 30.3,
+    "Mar": 54.7,
+    "Apr": 53.3,
+    "Mei": 26.3,
+    "Jun": 11.6,
+    "Jul": -2.0,
+    "Agu": 27.2,
+    "Sep": 57.6,
+    "Okt": 77.5,
+    "Nov": 87.6,
+    "Des": 8.2
+   }
+  }
+ },
+ "beda_sst_selatan_minus_utara": {
+  "Jan": -0.259,
+  "Feb": -0.191,
+  "Mar": -0.394,
+  "Apr": -0.674,
+  "Mei": -1.293,
+  "Jun": -1.493,
+  "Jul": -1.888,
+  "Agu": -2.102,
+  "Sep": -2.03,
+  "Okt": -1.514,
+  "Nov": -0.506,
+  "Des": -0.033
+ },
+ "sst_amplitudo_musiman": {
+  "pantai_selatan": 3.31,
+  "spermonde": 1.87,
+  "selat_utara": 1.71,
+  "dewakang": 2.93,
+  "flores": 2.9,
+  "selat_selatan": 2.59
+ },
+ "bulan_sst_minimum": {
+  "pantai_selatan": "Agu",
+  "spermonde": "Agu",
+  "selat_utara": "Agu",
+  "dewakang": "Agu",
+  "flores": "Agu",
+  "selat_selatan": "Agu"
+ },
+ "chl_rasio_musim": {
+  "pantai_selatan": 4.54,
+  "spermonde": 1.58,
+  "selat_utara": 1.99,
+  "dewakang": 3.99,
+  "flores": 3.19,
+  "selat_selatan": 2.54
+ },
+ "bulan_chl_maksimum": {
+  "pantai_selatan": "Agu",
+  "spermonde": "Sep",
+  "selat_utara": "Feb",
+  "dewakang": "Agu",
+  "flores": "Sep",
+  "selat_selatan": "Agu"
+ },
+ "argo": {
+  "n_profil_per_bulan": {
+   "Jan": 16,
+   "Feb": 13,
+   "Mar": 15,
+   "Apr": 15,
+   "Mei": 11,
+   "Jun": 12,
+   "Jul": 14,
+   "Agu": 6,
+   "Sep": 9,
+   "Okt": 20,
+   "Nov": 23,
+   "Des": 16
+  },
+  "D20_m": 126.3,
+  "gprime": 0.03289,
+  "H1_m": 126.3,
+  "c_2lapis_ms": 1.977,
+  "c1_SL_ms": 2.128,
+  "R_2lapis_km": 155.5,
+  "R_SL_km": 167.5,
+  "N2_maks": 0.00042,
+  "z_N2_maks": 105.0,
+  "D20_bulanan": {
+   "Jan": 142.4,
+   "Feb": 134.8,
+   "Mar": 121.6,
+   "Apr": 109.5,
+   "Mei": 115.6,
+   "Jun": 122.5,
+   "Jul": 114.9,
+   "Agu": 112.3,
+   "Sep": 121.1,
+   "Okt": 129.3,
+   "Nov": 134.3,
+   "Des": 131.8
+  },
+  "T_50m_bulanan": {
+   "Jan": 28.988,
+   "Feb": 28.549,
+   "Mar": 28.511,
+   "Apr": 28.798,
+   "Mei": 28.627,
+   "Jun": 27.695,
+   "Jul": 26.438,
+   "Agu": 25.253,
+   "Sep": 26.463,
+   "Okt": 28.058,
+   "Nov": 29.145,
+   "Des": 29.384
+  },
+  "T_100m_bulanan": {
+   "Jan": 26.061,
+   "Feb": 24.761,
+   "Mar": 24.167,
+   "Apr": 22.995,
+   "Mei": 22.209,
+   "Jun": 22.143,
+   "Jul": 22.027,
+   "Agu": 21.048,
+   "Sep": 22.273,
+   "Okt": 24.422,
+   "Nov": 25.094,
+   "Des": 25.404
+  }
+ },
+ "kedalaman_asal_air_dingin_m": {
+  "bulan": "Agu",
+  "sst_min": 26.48,
+  "z_m": 27.0,
+  "T_permukaan_argo": 27.16
+ },
+ "arlindo_penampang": {
+  "lat": -3.75,
+  "lon_barat": 117.5,
+  "lon_timur": 119.5,
+  "lebar_km": 222.0,
+  "Tr_ML_klim_Sv": {
+   "Jan": 0.159,
+   "Feb": -0.108,
+   "Mar": -0.163,
+   "Apr": -0.122,
+   "Mei": -0.215,
+   "Jun": -0.343,
+   "Jul": -0.511,
+   "Agu": -0.667,
+   "Sep": -0.651,
+   "Okt": -0.444,
+   "Nov": -0.359,
+   "Des": 0.102
+  },
+  "Tr_0_50_klim_Sv": {
+   "Jan": 0.373,
+   "Feb": -0.461,
+   "Mar": -0.722,
+   "Apr": -0.604,
+   "Mei": -0.885,
+   "Jun": -1.099,
+   "Jul": -1.537,
+   "Agu": -1.94,
+   "Sep": -2.022,
+   "Okt": -1.568,
+   "Nov": -1.459,
+   "Des": 0.186
+  },
+  "v_klim_ms": {
+   "Jan": 0.039,
+   "Feb": -0.04,
+   "Mar": -0.064,
+   "Apr": -0.05,
+   "Mei": -0.076,
+   "Jun": -0.094,
+   "Jul": -0.133,
+   "Agu": -0.167,
+   "Sep": -0.174,
+   "Okt": -0.134,
+   "Nov": -0.128,
+   "Des": 0.023
+  },
+  "Tr_ML_rata_Sv": -0.277,
+  "Tr_0_50_rata_Sv": -0.978,
+  "bulan_ke_selatan": 10,
+  "Tr_0_50_musim": {
+   "DJF (musim barat)": 0.033,
+   "JJA (musim timur)": -1.525,
+   "SON (peralihan II)": -1.683
+  },
+  "catatan": "Berkas GLORYS kelompok hanya berisi kedalaman 0,494 m; transpor dihitung untuk lapisan campuran (v·MLD) dan 0–50 m dengan asumsi v seragam. Transpor total Arlindo (permukaan–dasar) tidak bisa dihitung dari berkas ini."
+ },
+ "budget_panas_C_per_bulan": {
+  "pantai_selatan": {
+   "dTdt": {
+    "Jan": -0.36,
+    "Feb": 0.132,
+    "Mar": 0.278,
+    "Apr": -0.302,
+    "Mei": -0.766,
+    "Jun": -0.848,
+    "Jul": -0.806,
+    "Agu": -0.22,
+    "Sep": 0.675,
+    "Okt": 1.413,
+    "Nov": 0.978,
+    "Des": -0.175
+   },
+   "Q": {
+    "Jan": -1.197,
+    "Feb": -0.906,
+    "Mar": -0.007,
+    "Apr": -0.092,
+    "Mei": -1.401,
+    "Jun": -1.693,
+    "Jul": -2.085,
+    "Agu": -0.596,
+    "Sep": 1.514,
+    "Okt": 1.964,
+    "Nov": 1.598,
+    "Des": -1.412
+   },
+   "adv_horizontal": {
+    "Jan": -1.248,
+    "Feb": -0.361,
+    "Mar": -0.096,
+    "Apr": -0.667,
+    "Mei": -0.936,
+    "Jun": -1.869,
+    "Jul": -3.842,
+    "Agu": -1.798,
+    "Sep": -1.547,
+    "Okt": -1.004,
+    "Nov": -0.492,
+    "Des": -1.505
+   },
+   "adv_vertikal": {
+    "Jan": -0.0,
+    "Feb": -0.0,
+    "Mar": -0.0,
+    "Apr": -0.657,
+    "Mei": -2.101,
+    "Jun": -4.082,
+    "Jul": -10.751,
+    "Agu": -9.051,
+    "Sep": -2.687,
+    "Okt": -3.109,
+    "Nov": -0.11,
+    "Des": -0.0
+   },
+   "adv_h_zonal": {
+    "Jan": -1.298,
+    "Feb": -0.719,
+    "Mar": 0.034,
+    "Apr": -0.227,
+    "Mei": 0.072,
+    "Jun": -0.55,
+    "Jul": -2.421,
+    "Agu": 0.271,
+    "Sep": -0.882,
+    "Okt": -0.291,
+    "Nov": -0.276,
+    "Des": -1.066
+   },
+   "adv_h_meridional": {
+    "Jan": 0.201,
+    "Feb": 0.262,
+    "Mar": -0.207,
+    "Apr": -0.516,
+    "Mei": -1.239,
+    "Jun": -1.58,
+    "Jul": -2.045,
+    "Agu": -2.334,
+    "Sep": -1.257,
+    "Okt": -0.993,
+    "Nov": -0.303,
+    "Des": -0.33
+   },
+   "adv_lokal": {
+    "Jan": -0.688,
+    "Feb": -1.163,
+    "Mar": -0.867,
+    "Apr": 0.033,
+    "Mei": 1.53,
+    "Jun": 2.446,
+    "Jul": 1.043,
+    "Agu": 3.666,
+    "Sep": 0.913,
+    "Okt": 0.925,
+    "Nov": -0.348,
+    "Des": -0.082
+   },
+   "residu": {
+    "Jan": 2.773,
+    "Feb": 2.562,
+    "Mar": 1.249,
+    "Apr": 1.082,
+    "Mei": 2.142,
+    "Jun": 4.35,
+    "Jul": 14.829,
+    "Agu": 7.559,
+    "Sep": 2.481,
+    "Okt": 2.637,
+    "Nov": 0.33,
+    "Des": 2.824
+   },
+   "w_total_mday": {
+    "Jan": 0.0,
+    "Feb": 0.0,
+    "Mar": 0.0,
+    "Apr": 1.071,
+    "Mei": 6.165,
+    "Jun": 7.075,
+    "Jul": 9.242,
+    "Agu": 9.861,
+    "Sep": 7.87,
+    "Okt": 5.431,
+    "Nov": 0.323,
+    "Des": 0.0
+   },
+   "dT_dasar_ML": {
+    "Jan": 0.03,
+    "Feb": 0.11,
+    "Mar": 0.2,
+    "Apr": 0.21,
+    "Mei": 0.12,
+    "Jun": 0.21,
+    "Jul": 0.43,
+    "Agu": 0.35,
+    "Sep": 0.14,
+    "Okt": 0.23,
+    "Nov": 0.13,
+    "Des": 0.1
+   },
+   "MLD": {
+    "Jan": 20.2,
+    "Feb": 16.1,
+    "Mar": 12.7,
+    "Apr": 10.6,
+    "Mei": 10.6,
+    "Jun": 11.0,
+    "Jul": 11.2,
+    "Agu": 11.5,
+    "Sep": 12.1,
+    "Okt": 12.1,
+    "Nov": 11.8,
+    "Des": 17.9
+   },
+   "musim": {
+    "DJF (musim barat)": {
+     "dTdt": -0.135,
+     "Q": -1.172,
+     "adv_horizontal": -1.038,
+     "adv_h_zonal": -1.027,
+     "adv_h_meridional": 0.044,
+     "adv_lokal": -0.644,
+     "adv_vertikal": 0.0,
+     "residu": 2.72
+    },
+    "JJA (musim timur)": {
+     "dTdt": -0.625,
+     "Q": -1.458,
+     "adv_horizontal": -2.503,
+     "adv_h_zonal": -0.9,
+     "adv_h_meridional": -1.986,
+     "adv_lokal": 2.385,
+     "adv_vertikal": -7.962,
+     "residu": 8.913
+    },
+    "SON (peralihan II)": {
+     "dTdt": 1.022,
+     "Q": 1.692,
+     "adv_horizontal": -1.014,
+     "adv_h_zonal": -0.483,
+     "adv_h_meridional": -0.851,
+     "adv_lokal": 0.497,
+     "adv_vertikal": -1.968,
+     "residu": 1.816
+    }
+   }
+  },
+  "selat_selatan": {
+   "dTdt": {
+    "Jan": -0.351,
+    "Feb": 0.239,
+    "Mar": 0.472,
+    "Apr": -0.045,
+    "Mei": -0.553,
+    "Jun": -0.68,
+    "Jul": -0.741,
+    "Agu": -0.162,
+    "Sep": 0.627,
+    "Okt": 1.009,
+    "Nov": 0.545,
+    "Des": -0.36
+   },
+   "Q": {
+    "Jan": -0.911,
+    "Feb": -0.52,
+    "Mar": 0.093,
+    "Apr": -0.14,
+    "Mei": -1.024,
+    "Jun": -1.078,
+    "Jul": -1.388,
+    "Agu": -0.621,
+    "Sep": 0.094,
+    "Okt": 0.784,
+    "Nov": 1.476,
+    "Des": -0.987
+   },
+   "adv_horizontal": {
+    "Jan": -0.836,
+    "Feb": -0.232,
+    "Mar": 0.039,
+    "Apr": -0.087,
+    "Mei": 0.086,
+    "Jun": 0.248,
+    "Jul": 0.293,
+    "Agu": 0.567,
+    "Sep": 1.629,
+    "Okt": 1.299,
+    "Nov": 0.493,
+    "Des": -0.731
+   },
+   "adv_vertikal": {
+    "Jan": -0.0,
+    "Feb": -0.0,
+    "Mar": -0.0,
+    "Apr": -0.255,
+    "Mei": -0.624,
+    "Jun": -0.809,
+    "Jul": -2.019,
+    "Agu": -1.864,
+    "Sep": -0.656,
+    "Okt": -0.571,
+    "Nov": -0.1,
+    "Des": -0.0
+   },
+   "adv_h_zonal": {
+    "Jan": -0.599,
+    "Feb": -0.151,
+    "Mar": 0.073,
+    "Apr": -0.249,
+    "Mei": -0.403,
+    "Jun": -0.465,
+    "Jul": -0.914,
+    "Agu": -1.097,
+    "Sep": -0.553,
+    "Okt": 0.082,
+    "Nov": 0.049,
+    "Des": -0.61
+   },
+   "adv_h_meridional": {
+    "Jan": -0.167,
+    "Feb": -0.084,
+    "Mar": -0.045,
+    "Apr": 0.118,
+    "Mei": 0.383,
+    "Jun": 0.507,
+    "Jul": 0.776,
+    "Agu": 1.486,
+    "Sep": 1.747,
+    "Okt": 0.998,
+    "Nov": 0.371,
+    "Des": -0.07
+   },
+   "adv_lokal": {
+    "Jan": -0.127,
+    "Feb": -0.069,
+    "Mar": -0.008,
+    "Apr": -0.091,
+    "Mei": 0.053,
+    "Jun": 0.015,
+    "Jul": -0.293,
+    "Agu": 0.613,
+    "Sep": 0.913,
+    "Okt": 0.413,
+    "Nov": 0.038,
+    "Des": 0.113
+   },
+   "residu": {
+    "Jan": 1.523,
+    "Feb": 1.059,
+    "Mar": 0.348,
+    "Apr": 0.528,
+    "Mei": 0.957,
+    "Jun": 0.944,
+    "Jul": 2.666,
+    "Agu": 1.142,
+    "Sep": -1.353,
+    "Okt": -0.917,
+    "Nov": -1.362,
+    "Des": 1.245
+   },
+   "w_total_mday": {
+    "Jan": 0.0,
+    "Feb": 0.0,
+    "Mar": 0.0,
+    "Apr": 0.408,
+    "Mei": 1.228,
+    "Jun": 1.405,
+    "Jul": 1.817,
+    "Agu": 1.906,
+    "Sep": 1.515,
+    "Okt": 1.121,
+    "Nov": 0.288,
+    "Des": 0.0
+   },
+   "dT_dasar_ML": {
+    "Jan": 0.03,
+    "Feb": 0.1,
+    "Mar": 0.19,
+    "Apr": 0.23,
+    "Mei": 0.23,
+    "Jun": 0.31,
+    "Jul": 0.68,
+    "Agu": 0.6,
+    "Sep": 0.24,
+    "Okt": 0.25,
+    "Nov": 0.15,
+    "Des": 0.1
+   },
+   "MLD": {
+    "Jan": 20.6,
+    "Feb": 15.4,
+    "Mar": 12.5,
+    "Apr": 11.1,
+    "Mei": 13.6,
+    "Jun": 16.3,
+    "Jul": 18.6,
+    "Agu": 18.7,
+    "Sep": 16.6,
+    "Okt": 15.0,
+    "Nov": 12.9,
+    "Des": 17.9
+   },
+   "musim": {
+    "DJF (musim barat)": {
+     "dTdt": -0.157,
+     "Q": -0.806,
+     "adv_horizontal": -0.6,
+     "adv_h_zonal": -0.454,
+     "adv_h_meridional": -0.107,
+     "adv_lokal": -0.028,
+     "adv_vertikal": 0.0,
+     "residu": 1.276
+    },
+    "JJA (musim timur)": {
+     "dTdt": -0.527,
+     "Q": -1.029,
+     "adv_horizontal": 0.369,
+     "adv_h_zonal": -0.825,
+     "adv_h_meridional": 0.923,
+     "adv_lokal": 0.112,
+     "adv_vertikal": -1.564,
+     "residu": 1.584
+    },
+    "SON (peralihan II)": {
+     "dTdt": 0.727,
+     "Q": 0.785,
+     "adv_horizontal": 1.141,
+     "adv_h_zonal": -0.141,
+     "adv_h_meridional": 1.039,
+     "adv_lokal": 0.455,
+     "adv_vertikal": -0.442,
+     "residu": -1.211
+    }
+   }
+  },
+  "selat_utara": {
+   "dTdt": {
+    "Jan": -0.281,
+    "Feb": 0.2,
+    "Mar": 0.52,
+    "Apr": 0.148,
+    "Mei": -0.356,
+    "Jun": -0.551,
+    "Jul": -0.501,
+    "Agu": -0.149,
+    "Sep": 0.38,
+    "Okt": 0.651,
+    "Nov": 0.238,
+    "Des": -0.299
+   },
+   "Q": {
+    "Jan": -0.624,
+    "Feb": -0.253,
+    "Mar": 0.315,
+    "Apr": -0.172,
+    "Mei": -0.188,
+    "Jun": -0.765,
+    "Jul": -1.287,
+    "Agu": -0.718,
+    "Sep": 0.399,
+    "Okt": 1.389,
+    "Nov": 1.712,
+    "Des": -0.848
+   },
+   "adv_horizontal": {
+    "Jan": -0.995,
+    "Feb": -0.74,
+    "Mar": 0.112,
+    "Apr": -0.731,
+    "Mei": -0.371,
+    "Jun": -0.268,
+    "Jul": -0.289,
+    "Agu": -0.381,
+    "Sep": 0.199,
+    "Okt": -0.029,
+    "Nov": -0.402,
+    "Des": -1.033
+   },
+   "adv_vertikal": {
+    "Jan": -0.0,
+    "Feb": -0.0,
+    "Mar": -0.0,
+    "Apr": -0.0,
+    "Mei": -0.0,
+    "Jun": -0.0,
+    "Jul": -0.0,
+    "Agu": -0.0,
+    "Sep": -0.115,
+    "Okt": -0.239,
+    "Nov": -0.0,
+    "Des": -0.0
+   },
+   "adv_h_zonal": {
+    "Jan": -0.295,
+    "Feb": -0.534,
+    "Mar": 0.109,
+    "Apr": -0.29,
+    "Mei": 0.011,
+    "Jun": 0.28,
+    "Jul": 0.579,
+    "Agu": 0.404,
+    "Sep": 0.894,
+    "Okt": 0.454,
+    "Nov": 0.136,
+    "Des": -0.496
+   },
+   "adv_h_meridional": {
+    "Jan": -0.699,
+    "Feb": -0.206,
+    "Mar": 0.003,
+    "Apr": -0.441,
+    "Mei": -0.382,
+    "Jun": -0.548,
+    "Jul": -0.868,
+    "Agu": -0.785,
+    "Sep": -0.695,
+    "Okt": -0.483,
+    "Nov": -0.538,
+    "Des": -0.537
+   },
+   "adv_lokal": {
+    "Jan": -0.434,
+    "Feb": -0.56,
+    "Mar": -0.402,
+    "Apr": -0.871,
+    "Mei": -0.394,
+    "Jun": 0.101,
+    "Jul": 0.377,
+    "Agu": 0.649,
+    "Sep": 1.871,
+    "Okt": -0.195,
+    "Nov": -0.902,
+    "Des": -0.132
+   },
+   "residu": {
+    "Jan": 1.771,
+    "Feb": 1.752,
+    "Mar": 0.495,
+    "Apr": 1.922,
+    "Mei": 0.597,
+    "Jun": 0.381,
+    "Jul": 0.699,
+    "Agu": 0.301,
+    "Sep": -1.973,
+    "Okt": -0.273,
+    "Nov": -0.171,
+    "Des": 1.714
+   },
+   "w_total_mday": {
+    "Jan": 0.0,
+    "Feb": 0.0,
+    "Mar": 0.0,
+    "Apr": 0.0,
+    "Mei": 0.0,
+    "Jun": 0.0,
+    "Jul": 0.0,
+    "Agu": 0.0,
+    "Sep": 0.259,
+    "Okt": 0.417,
+    "Nov": 0.0,
+    "Des": 0.0
+   },
+   "dT_dasar_ML": {
+    "Jan": 0.02,
+    "Feb": 0.11,
+    "Mar": 0.18,
+    "Apr": 0.22,
+    "Mei": 0.17,
+    "Jun": 0.26,
+    "Jul": 0.58,
+    "Agu": 0.55,
+    "Sep": 0.25,
+    "Okt": 0.28,
+    "Nov": 0.15,
+    "Des": 0.1
+   },
+   "MLD": {
+    "Jan": 19.3,
+    "Feb": 12.3,
+    "Mar": 11.1,
+    "Apr": 10.7,
+    "Mei": 12.1,
+    "Jun": 15.1,
+    "Jul": 16.7,
+    "Agu": 17.8,
+    "Sep": 16.9,
+    "Okt": 15.0,
+    "Nov": 12.8,
+    "Des": 17.2
+   },
+   "musim": {
+    "DJF (musim barat)": {
+     "dTdt": -0.127,
+     "Q": -0.575,
+     "adv_horizontal": -0.922,
+     "adv_h_zonal": -0.442,
+     "adv_h_meridional": -0.481,
+     "adv_lokal": -0.375,
+     "adv_vertikal": 0.0,
+     "residu": 1.745
+    },
+    "JJA (musim timur)": {
+     "dTdt": -0.4,
+     "Q": -0.923,
+     "adv_horizontal": -0.313,
+     "adv_h_zonal": 0.421,
+     "adv_h_meridional": -0.734,
+     "adv_lokal": 0.375,
+     "adv_vertikal": 0.0,
+     "residu": 0.46
+    },
+    "SON (peralihan II)": {
+     "dTdt": 0.423,
+     "Q": 1.166,
+     "adv_horizontal": -0.077,
+     "adv_h_zonal": 0.495,
+     "adv_h_meridional": -0.572,
+     "adv_lokal": 0.258,
+     "adv_vertikal": -0.118,
+     "residu": -0.806
+    }
+   }
+  }
+ },
+ "lebar_pita_upwelling_km": 155.5,
+ "pasut": {
+  "sumber": "Arus timur–barat (utide).nc, Arus utara–selatan (vtide).nc (MULTIOBS_GLO_PHY_UV_3D_MYNRT_015_003 · cmems_obs-mob_glo_phy-cur_my_0.125deg_PT1H-i_202611, komponen pasut arus permukaan jam-an)",
+  "produk": "MULTIOBS_GLO_PHY_UV_3D_MYNRT_015_003",
+  "dataset": "cmems_obs-mob_glo_phy-cur_my_0.125deg_PT1H-i_202611",
+  "periode": [
+   "2013-01-01 00:00",
+   "2017-12-31 23:00"
+  ],
+  "n_jam": 43824,
+  "ambang": {
+   "U_eff_ms": 0.348,
+   "h_m": 570.0,
+   "log10_hU3": 4.13,
+   "formzahl": 0.24,
+   "konstituen": [
+    {
+     "nama": "M2",
+     "amp_u_cms": 2.99,
+     "amp_v_cms": 27.87,
+     "fase_u": 135.1,
+     "fase_v": 294.7
+    },
+    {
+     "nama": "S2",
+     "amp_u_cms": 1.55,
+     "amp_v_cms": 14.38,
+     "fase_u": 91.3,
+     "fase_v": 252.5
+    },
+    {
+     "nama": "N2",
+     "amp_u_cms": 0.52,
+     "amp_v_cms": 4.78,
+     "fase_u": 10.9,
+     "fase_v": 170.2
+    },
+    {
+     "nama": "K2",
+     "amp_u_cms": 0.33,
+     "amp_v_cms": 3.05,
+     "fase_u": 244.1,
+     "fase_v": 46.9
+    },
+    {
+     "nama": "K1",
+     "amp_u_cms": 0.68,
+     "amp_v_cms": 5.78,
+     "fase_u": 154.6,
+     "fase_v": 310.5
+    },
+    {
+     "nama": "O1",
+     "amp_u_cms": 0.65,
+     "amp_v_cms": 4.23,
+     "fase_u": 265.6,
+     "fase_v": 56.2
+    },
+    {
+     "nama": "P1",
+     "amp_u_cms": 0.23,
+     "amp_v_cms": 2.1,
+     "fase_u": 179.1,
+     "fase_v": 332.3
+    },
+    {
+     "nama": "Q1",
+     "amp_u_cms": 0.17,
+     "amp_v_cms": 0.98,
+     "fase_u": 143.4,
+     "fase_v": 296.3
+    }
+   ],
+   "U_maks_ms": 0.593
+  },
+  "log10_hU3_kotak": {
+   "pantai_selatan": 5.08,
+   "spermonde": 5.04,
+   "selat_utara": 6.55,
+   "dewakang": 4.79,
+   "flores": 5.21,
+   "selat_selatan": 4.68
+  },
+  "ambang_SH": 2.7,
+  "luas_teraduk_km2": 597.0
+ },
+ "lagkorelasi": {
+  "lags": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "r": {
+   "SST pantai selatan vs ONI": [
+    -0.659,
+    -0.621,
+    -0.535,
+    -0.396,
+    -0.267,
+    -0.137,
+    -0.027,
+    0.071,
+    0.168,
+    0.272
+   ],
+   "SST pantai selatan vs DMI": [
+    -0.333,
+    -0.432,
+    -0.47,
+    -0.486,
+    -0.411,
+    -0.276,
+    -0.081,
+    0.057,
+    0.223,
+    0.359
+   ],
+   "log10 Chl pantai selatan vs ONI": [
+    0.572,
+    0.541,
+    0.475,
+    0.403,
+    0.347,
+    0.282,
+    0.222,
+    0.161,
+    0.11,
+    0.074
+   ],
+   "log10 Chl pantai selatan vs DMI": [
+    0.29,
+    0.259,
+    0.298,
+    0.296,
+    0.2,
+    0.156,
+    0.097,
+    0.055,
+    -0.124,
+    -0.164
+   ],
+   "SST selat tengah vs ONI": [
+    -0.593,
+    -0.517,
+    -0.386,
+    -0.206,
+    -0.051,
+    0.1,
+    0.229,
+    0.341,
+    0.428,
+    0.514
+   ],
+   "SST selat tengah vs DMI": [
+    -0.536,
+    -0.582,
+    -0.529,
+    -0.471,
+    -0.397,
+    -0.241,
+    -0.024,
+    0.186,
+    0.378,
+    0.482
+   ],
+   "arus v selat tengah vs ONI": [
+    -0.266,
+    -0.31,
+    -0.322,
+    -0.342,
+    -0.29,
+    -0.207,
+    -0.057,
+    0.077,
+    0.217,
+    0.365
+   ],
+   "arus v selat tengah vs DMI": [
+    -0.203,
+    -0.291,
+    -0.44,
+    -0.466,
+    -0.443,
+    -0.456,
+    -0.267,
+    -0.185,
+    -0.07,
+    0.079
+   ]
+  },
+  "catatan": "lag positif = indeks mendahului; anomali = bulan dikurangi klimatologi 2013–2017"
+ },
+ "regresi_indeks": {
+  "sst_pantai_selatan|oni": {
+   "slope": -0.2634,
+   "r": -0.396,
+   "n": 60
+  },
+  "sst_pantai_selatan|dmi": {
+   "slope": -0.918,
+   "r": -0.486,
+   "n": 60
+  },
+  "chl_pantai_selatan|oni": {
+   "slope": 0.0731,
+   "r": 0.403,
+   "n": 60
+  },
+  "chl_pantai_selatan|dmi": {
+   "slope": 0.1524,
+   "r": 0.296,
+   "n": 60
+  },
+  "sst_selat_utara|oni": {
+   "slope": -0.0942,
+   "r": -0.206,
+   "n": 60
+  },
+  "sst_selat_utara|dmi": {
+   "slope": -0.6138,
+   "r": -0.471,
+   "n": 60
+  },
+  "v_selat_utara|oni": {
+   "slope": -0.0273,
+   "r": -0.342,
+   "n": 60
+  },
+  "v_selat_utara|dmi": {
+   "slope": -0.1057,
+   "r": -0.466,
+   "n": 60
+  }
+ },
+ "musim_timur_per_tahun": [
+  {
+   "tahun": 2013,
+   "sst_selatan_JJAS": 27.634,
+   "chl_selatan_JJAS": 0.702,
+   "M_off_selatan_JJAS": 4.312,
+   "oni_JJAS": -0.37,
+   "dmi_JJAS": -0.3,
+   "oni_Mei": -0.3,
+   "dmi_Mei": -0.51
+  },
+  {
+   "tahun": 2014,
+   "sst_selatan_JJAS": 26.818,
+   "chl_selatan_JJAS": 1.362,
+   "M_off_selatan_JJAS": 5.53,
+   "oni_JJAS": 0.15,
+   "dmi_JJAS": -0.23,
+   "oni_Mei": 0.35,
+   "dmi_Mei": -0.09
+  },
+  {
+   "tahun": 2015,
+   "sst_selatan_JJAS": 26.036,
+   "chl_selatan_JJAS": 1.865,
+   "M_off_selatan_JJAS": 5.934,
+   "oni_JJAS": 1.59,
+   "dmi_JJAS": 0.35,
+   "oni_Mei": 1.04,
+   "dmi_Mei": 0.24
+  },
+  {
+   "tahun": 2016,
+   "sst_selatan_JJAS": 27.716,
+   "chl_selatan_JJAS": 1.26,
+   "M_off_selatan_JJAS": 3.963,
+   "oni_JJAS": -0.22,
+   "dmi_JJAS": -0.52,
+   "oni_Mei": 0.57,
+   "dmi_Mei": -0.11
+  },
+  {
+   "tahun": 2017,
+   "sst_selatan_JJAS": 27.21,
+   "chl_selatan_JJAS": 1.031,
+   "M_off_selatan_JJAS": 4.691,
+   "oni_JJAS": 0.04,
+   "dmi_JJAS": 0.33,
+   "oni_Mei": 0.35,
+   "dmi_Mei": 0.54
+  }
+ ],
+ "kedalaman_ekman_m": {
+  "Az=0,01": 125.0
+ },
+ "generated": "2026-12-09 14:34"
+}

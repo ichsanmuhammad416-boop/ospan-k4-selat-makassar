@@ -1,0 +1,20 @@
+{
+ "keterangan": "Prediksi B1 (proposal H3) dari analisis skala, dikunci sebelum data diolah. Asumsi di bawah; dashboard membandingkan baris-baris ini dengan data/dashboard.json.",
+ "asumsi": {"U10_ms": 6.0, "arah_datang_deg": 110, "tau_Nm2": 0.057, "lintang_deg": -5.5, "f_s": -1.398e-5,
+            "gprime": 0.03, "H1_m": 100, "c_ms": 1.73, "U_pasut_ambang_ms": 0.25, "h_ambang_m": 650,
+            "v_arlindo_permukaan_ms": -0.3, "lebar_penampang_km": 200, "Az_m2s": 0.01},
+ "baris": [
+  {"key": "musim", "besaran": "Musim upwelling pantai selatan (M lintas pantai > 1 m²/s)", "prediksi": "Jun–Sep", "satuan": "bulan"},
+  {"key": "M_sel", "besaran": "Transpor Ekman menjauhi pantai selatan, JJA", "prediksi": 3.75, "satuan": "m²/s"},
+  {"key": "M_bar", "besaran": "Transpor Ekman menjauhi pantai barat (Spermonde), JJA", "prediksi": 1.36, "satuan": "m²/s"},
+  {"key": "wE", "besaran": "Ekman pumping w_E rata-rata kotak selat selatan, JJA", "prediksi": 1.0, "satuan": "m/hari"},
+  {"key": "R", "besaran": "Radius deformasi baroklinik R di 5° LS", "prediksi": 124, "satuan": "km"},
+  {"key": "w_pantai", "besaran": "Kecepatan naik di pita pantai w = M/R, JJA", "prediksi": 2.6, "satuan": "m/hari"},
+  {"key": "hU3", "besaran": "log10(h/U³) di ambang Dewakang", "prediksi": 4.62, "satuan": "log10 (m⁻² s³)"},
+  {"key": "Tr", "besaran": "Transpor Arlindo lapisan 0–50 m pada penampang selat, JJA", "prediksi": -3.0, "satuan": "Sv (− = ke selatan)"},
+  {"key": "Tr_djf", "besaran": "Transpor Arlindo lapisan 0–50 m, DJF", "prediksi": -0.5, "satuan": "Sv"},
+  {"key": "amp", "besaran": "Amplitudo musiman SST pantai selatan (maks − min)", "prediksi": 2.5, "satuan": "°C"},
+  {"key": "advv", "besaran": "Adveksi meridional (arah Arlindo) pada budget panas selat selatan, JJA", "prediksi": 0.2, "satuan": "°C/bulan"},
+  {"key": "advz", "besaran": "Suku vertikal (upwelling) pada budget panas selat selatan, JJA", "prediksi": -1.0, "satuan": "°C/bulan"}
+ ]
+}
