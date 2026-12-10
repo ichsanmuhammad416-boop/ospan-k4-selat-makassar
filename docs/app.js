@@ -45,10 +45,20 @@ function renderRingkasan() {
   const k = K(), e = R.ekman_musim[JJA], ap = k.ap;
   const warmAdv = k.bs[JJA].adv_h_meridional > 0;
   document.getElementById("sum-text").innerHTML = `
-  <p><b>Musim ikan pelagis kecil di Spermonde dan pantai selatan Sulawesi Selatan dikendalikan angin musim timur, bukan oleh air yang “mengalir turun” dari Pasifik.</b></p>
-  <p>Mulai sekitar ${MON[k.Ms.findIndex(x => x > 1)]}, angin timur–tenggara bertiup kencang (rata-rata ${fmt(e.U_selatan)} m/s pada Juni–Agustus). Karena bumi berputar, angin ini menyeret air permukaan menjauhi pantai selatan, dan air yang lebih dingin serta kaya hara naik dari kedalaman puluhan meter menggantikannya.</p>
-  <p>Satelit melihat hasilnya: pada ${MON[k.iMin]} laut dekat pantai selatan ${fmt(Math.abs(k.dT))} °C lebih dingin daripada Selat Makassar di utaranya, dan klorofil (tanda makanan ikan) naik sampai ${fmt(k.chlRat)} kali dibanding bulan paling miskin. Arus Lintas Indonesia memang mengalir ke selatan hampir sepanjang tahun, tetapi air permukaan yang dibawanya dari utara ${warmAdv ? "lebih hangat, sehingga justru sedikit menghangatkan" : "tidak cukup dingin untuk menjelaskan"} perairan selatan pada musim timur.</p>
-  <p><b>Bisa diprakirakan?</b> Sebagian. Waktu musim mengikuti kalender angin monsun, jadi musim ikan hampir selalu jatuh pada Juni–Oktober. Kekuatannya berubah dari tahun ke tahun: tahun dengan angin timur lebih kencang, seperti 2015 saat El Niño dan IOD positif, lebih dingin dan lebih subur. Pantau sejak April–Mei: prakiraan angin musim timur, prakiraan El Niño dan IOD, serta suhu laut dan citra klorofil di pantai selatan.</p>`;
+  <div class="summary-lead">
+    <span class="eyebrow">TEMUAN UTAMA</span>
+    <h2>Angin musim timur memicu upwelling lokal.</h2>
+    <p>Angin timur–tenggara mendorong air permukaan menjauhi pantai selatan. Air termoklin yang lebih dingin dan kaya hara kemudian naik menggantikannya.</p>
+    <div class="summary-tags"><span>Juni–Oktober</span><span>Ekman</span><span>Termoklin</span></div>
+  </div>
+  <div class="summary-points">
+    <div><b>Arlindo</b><span>Mengalir ke selatan hampir sepanjang tahun; bukan pemicu utama pendinginan musiman.</span></div>
+    <div><b>Angin timur</b><span>Mengangkat air bawah permukaan dan mendinginkan pesisir selatan.</span></div>
+    <div><b>Klorofil</b><span>Meningkat saat nutrien dari lapisan bawah terangkat.</span></div>
+  </div>
+  <details class="more-detail"><summary>Lihat interpretasi dan batasan</summary>
+    <p>Arlindo menyediakan massa air termoklin yang relatif dingin di bawah permukaan. Angin musim timur membantu mengangkatnya ke permukaan. Kekuatan kejadian bervariasi antartahun; periode kajian hanya mencakup lima musim timur, sehingga hubungan ENSO/IOD perlu ditafsirkan hati-hati.</p>
+  </details>`;
   document.getElementById("sum-kpi").innerHTML = [
     [k.musimSel, "musim upwelling pantai selatan (transpor Ekman ke laut > 1 m²/s)"],
     [`${sgn(e.M_off_selatan)} m²/s`, "transpor Ekman menjauhi pantai selatan, Jun–Agu"],
