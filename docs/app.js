@@ -427,7 +427,7 @@ function renderMetode() {
   <li>Paulson, C. A., &amp; Simpson, J. J. (1977). Irradiance measurements in the upper ocean. <i>Journal of Physical Oceanography</i>, 7, 952–956.</li></ul>`;
 }
 
-const RENDER = {ringkasan: renderRingkasan, peta: renderPeta, stasiun: renderStasiun, prediksi: renderPrediksi,
+const RENDER = {beranda: renderRingkasan, peta: renderPeta, stasiun: renderStasiun, prediksi: renderPrediksi,
                 klaim: renderKlaim, kalkulator: renderKalkulator, skenario: renderSkenario, metode: renderMetode};
 
 Promise.all([fetch("data/dashboard.json").then(r => r.json()), fetch("data/prediksi_b1.json").then(r => r.json())]).then(([d, p]) => {
@@ -435,7 +435,7 @@ Promise.all([fetch("data/dashboard.json").then(r => r.json()), fetch("data/predi
   document.getElementById("gen").textContent = "data/dashboard.json (" + d.generated + ")";
   if (!R.status_data.D4.berkas || !R.pasut)
     document.getElementById("datawarn").innerHTML = `<p class="warn">Versi sementara: ${!R.status_data.D4.berkas ? "SST memakai GLORYS (OSTIA belum diolah). " : ""}${!R.pasut ? "Arus pasut belum diolah." : ""}</p>`;
-  const start = (location.hash || "#ringkasan").slice(1);
-  showTab(RENDER[start] ? start : "ringkasan");
+  const start = (location.hash || "#beranda").slice(1);
+  showTab(RENDER[start] ? start : "beranda");
   window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (RENDER[h]) showTab(h); });
 });
