@@ -435,7 +435,6 @@ Promise.all([fetch("data/dashboard.json").then(r => r.json()), fetch("data/predi
   if (!R.status_data.D4.berkas || !R.pasut)
     document.getElementById("datawarn").innerHTML = `<p class="warn">Versi sementara: ${!R.status_data.D4.berkas ? "SST memakai GLORYS (OSTIA belum diolah). " : ""}${!R.pasut ? "Arus pasut belum diolah." : ""}</p>`;
   const start = (location.hash || "#beranda").slice(1);
-  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  if (location.search || location.hash) history.replaceState(null, "", location.pathname);
   showTab(RENDER[start] ? start : "beranda");
-  window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (RENDER[h]) showTab(h); });
 });
